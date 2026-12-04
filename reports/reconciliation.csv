@@ -1,0 +1,7 @@
+vendor,invoice,period,check,item,detail,amount
+Contoso Licensing,CL-2026-11,2026-11,Billed above usage,M365-E3,Billed for 212; inventory shows 205 in use.,252.0
+Contoso Licensing,CL-2026-11,2026-11,Math error,M365-F3,"64 x $8.00 = $512.00, billed $521.00.",9.0
+Fabrikam Backup,FB-7781B,2026-10,Duplicate invoice,,2026-10 was already billed on FB-7781.,1782.0
+Northwind Telecom,NW-10592,2026-11,SLA credit not applied,SLA-CREDIT,"Uptime was 99.31%, which earns a 10% credit ($408.00). Credit on invoice: $0.00.",408.0
+Northwind Telecom,NW-10592,2026-11,Price above contract,SIP-LINE,Billed $19.50 per unit; contract rate is $18.00.,210.0
+Northwind Telecom,NW-10592,2026-11,Not in contract,ROUTER-RENT,Router rental isn't a contracted item. Confirm it was approved.,0.0

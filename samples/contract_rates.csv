@@ -1,0 +1,7 @@
+vendor,item_code,description,unit,unit_rate
+Northwind Telecom,SIP-LINE,Voice line,line/month,18.00
+Northwind Telecom,FIBER-1G,1 Gbps fiber circuit,circuit/month,650.00
+Contoso Licensing,M365-E3,Microsoft 365 E3,user/month,36.00
+Contoso Licensing,M365-F3,Microsoft 365 F3,user/month,8.00
+Fabrikam Backup,BACKUP-TB,Cloud backup storage,TB/month,45.00
+Fabrikam Backup,ENDPOINT,Endpoint backup agent,device/month,4.50

@@ -1,0 +1,9 @@
+vendor,period,item_code,quantity
+Contoso Licensing,2026-10,M365-E3,212
+Contoso Licensing,2026-10,M365-F3,64
+Contoso Licensing,2026-11,M365-E3,205
+Contoso Licensing,2026-11,M365-F3,64
+Northwind Telecom,2026-10,SIP-LINE,140
+Northwind Telecom,2026-11,SIP-LINE,140
+Fabrikam Backup,2026-10,ENDPOINT,276
+Fabrikam Backup,2026-11,ENDPOINT,270

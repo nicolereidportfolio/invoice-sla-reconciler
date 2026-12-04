@@ -1,0 +1,5 @@
+vendor,metric,below_pct,credit_pct
+Northwind Telecom,monthly uptime,99.9,5
+Northwind Telecom,monthly uptime,99.5,10
+Northwind Telecom,monthly uptime,99.0,25
+Fabrikam Backup,monthly uptime,99.9,10

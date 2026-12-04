@@ -1,0 +1,17 @@
+vendor,invoice_number,period,item_code,description,quantity,unit_price,line_total
+Northwind Telecom,NW-10481,2026-10,SIP-LINE,Voice line,140,18.00,2520.00
+Northwind Telecom,NW-10481,2026-10,FIBER-1G,1 Gbps fiber circuit,2,650.00,1300.00
+Northwind Telecom,NW-10592,2026-11,SIP-LINE,Voice line,140,19.50,2730.00
+Northwind Telecom,NW-10592,2026-11,FIBER-1G,1 Gbps fiber circuit,2,650.00,1300.00
+Northwind Telecom,NW-10592,2026-11,ROUTER-RENT,Router rental,2,25.00,50.00
+Contoso Licensing,CL-2026-10,2026-10,M365-E3,Microsoft 365 E3,212,36.00,7632.00
+Contoso Licensing,CL-2026-10,2026-10,M365-F3,Microsoft 365 F3,64,8.00,512.00
+Contoso Licensing,CL-2026-11,2026-11,M365-E3,Microsoft 365 E3,212,36.00,7632.00
+Contoso Licensing,CL-2026-11,2026-11,M365-F3,Microsoft 365 F3,64,8.00,521.00
+Fabrikam Backup,FB-7781,2026-10,BACKUP-TB,Cloud backup storage,12,45.00,540.00
+Fabrikam Backup,FB-7781,2026-10,ENDPOINT,Endpoint backup agent,276,4.50,1242.00
+Fabrikam Backup,FB-7781B,2026-10,BACKUP-TB,Cloud backup storage,12,45.00,540.00
+Fabrikam Backup,FB-7781B,2026-10,ENDPOINT,Endpoint backup agent,276,4.50,1242.00
+Fabrikam Backup,FB-7865,2026-11,BACKUP-TB,Cloud backup storage,12,45.00,540.00
+Fabrikam Backup,FB-7865,2026-11,ENDPOINT,Endpoint backup agent,270,4.50,1215.00
+Fabrikam Backup,FB-7865,2026-11,SLA-CREDIT,"SLA credit, November",1,-175.50,-175.50
